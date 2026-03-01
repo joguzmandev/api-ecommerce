@@ -1,4 +1,4 @@
-package com.jguzman.ecommerce;
+package com.jguzman;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

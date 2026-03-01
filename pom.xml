@@ -10,22 +10,9 @@
 	</parent>
 	<groupId>com.jguzman.ecommerce</groupId>
 	<artifactId>Api-Ecommerce</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
+	<version>1.0.0.0</version>
 	<name>Api-Ecommerce</name>
 	<description>Restfull API for Ecommerce</description>
-	<url/>
-	<licenses>
-		<license/>
-	</licenses>
-	<developers>
-		<developer/>
-	</developers>
-	<scm>
-		<connection/>
-		<developerConnection/>
-		<tag/>
-		<url/>
-	</scm>
 	<properties>
 		<java.version>21</java.version>
 	</properties>
